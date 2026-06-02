@@ -23,3 +23,13 @@ This project is part of the DecodeLabs DevOps Industrial Training Program. The p
 ### Initialize Repository
 ```bash
 git init
+
+### Commit changes
+```bash
+git add .
+git commit -m" Added"
+
+### Git Status check
+```bash
+git status
+
